@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexa Studio</title>
+  <meta name="description" content="Большой современный сайт с красивым дизайном, секциями, отзывами и формой обратной связи.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <a class="logo" href="#home">
+        <span class="logo-mark">N</span>
+        <span>
+          <strong>Nexa Studio</strong>
+          <small>Creative Digital Agency</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#services">Услуги</a>
+        <a href="#projects">Проекты</a>
+        <a href="#pricing">Цены</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Сменить тему"><span></span></button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Открыть меню">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-copy reveal">
+          <p class="label">Большой готовый сайт</p>
+          <h1>Стильный веб-сайт, который можно открыть и редактировать в VS Code.</h1>
+          <p class="hero-text">
+            Здесь уже собраны крупный первый экран, карточки услуг, фильтр проектов, тарифы,
+            отзывы, FAQ и рабочая контактная форма с демо-логикой на JavaScript.
+          </p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="#contact">Заказать сайт</a>
+            <a class="btn btn-secondary" href="#projects">Смотреть кейсы</a>
+          </div>
+          <div class="stats">
+            <article><strong data-counter="140">0</strong><span>проектов</span></article>
+            <article><strong data-counter="38">0</strong><span>рост конверсии</span></article>
+            <article><strong data-counter="12">0</strong><span>человек в команде</span></article>
+          </div>
+        </div>
+
+        <div class="hero-panel reveal">
+          <div class="window-dots">
+            <span class="red"></span>
+            <span class="yellow"></span>
+            <span class="green"></span>
+          </div>
+          <div class="panel-grid">
+            <article class="panel-card panel-accent">
+              <small>Результат</small>
+              <strong>+38%</strong>
+              <p>Конверсия выросла после редизайна и ускорения мобильной версии сайта.</p>
+            </article>
+            <article class="panel-card">
+              <small>Активность</small>
+              <div class="bars">
+                <span style="height:40%"></span>
+                <span style="height:62%"></span>
+                <span style="height:56%"></span>
+                <span style="height:80%"></span>
+                <span style="height:94%"></span>
+              </div>
+            </article>
+            <article class="panel-card panel-wide">
+              <small>Сильная подача</small>
+              <h3>Градиенты, выразительная типографика и длинная структура вместо скучного шаблона.</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="brands section reveal">
+        <p class="label">Бренды и команды</p>
+        <div class="brand-row">
+          <span>ALTURA</span>
+          <span>PIXORA</span>
+          <span>ORIGIN</span>
+          <span>NOVA</span>
+          <span>VECTOR</span>
+          <span>FUTURE LAB</span>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="heading reveal">
+          <p class="label">Услуги</p>
+          <h2>Сайт не просто красиво выглядит, а ведёт посетителя к действию.</h2>
+        </div>
+        <div class="grid cards-3">
+          <article class="card reveal"><span class="num">01</span><h3>Прототип</h3><p>Собираем структуру, путь пользователя и логику экранов.</p></article>
+          <article class="card reveal"><span class="num">02</span><h3>Дизайн</h3><p>Создаём визуальный стиль, который отличает проект от конкурентов.</p></article>
+          <article class="card reveal"><span class="num">03</span><h3>Верстка</h3><p>Делаем адаптивный фронтенд, аккуратные анимации и чистый код.</p></article>
+          <article class="card reveal"><span class="num">04</span><h3>Тексты</h3><p>Пишем сильные заголовки, смыслы и аргументы для клиента.</p></article>
+          <article class="card reveal"><span class="num">05</span><h3>Интеграции</h3><p>Подключаем формы, аналитику, CRM и события для рекламы.</p></article>
+          <article class="card reveal"><span class="num">06</span><h3>Поддержка</h3><p>Улучшаем сайт после запуска по данным и обратной связи.</p></article>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="heading reveal">
+          <p class="label">Проекты</p>
+          <h2>Большая витрина кейсов с фильтрацией по направлениям.</h2>
+        </div>
+        <div class="filters reveal">
+          <button class="filter active" type="button" data-filter="all">Все</button>
+          <button class="filter" type="button" data-filter="brand">Брендинг</button>
+          <button class="filter" type="button" data-filter="saas">SaaS</button>
+          <button class="filter" type="button" data-filter="shop">E-commerce</button>
+        </div>
+        <div class="grid cards-3" id="projectGrid">
+          <article class="project reveal" data-category="brand"><div class="preview g1"></div><h3>Pulse Atelier</h3><p>Имиджевый сайт для интерьерной студии.</p></article>
+          <article class="project reveal" data-category="saas"><div class="preview g2"></div><h3>Orbit Sync</h3><p>Лендинг сервиса автоматизации процессов.</p></article>
+          <article class="project reveal" data-category="shop"><div class="preview g3"></div><h3>Luna Market</h3><p>Коммерческая страница для онлайн-магазина.</p></article>
+          <article class="project reveal" data-category="brand"><div class="preview g4"></div><h3>Mono Craft</h3><p>Портфолио бренда предметного дизайна.</p></article>
+          <article class="project reveal" data-category="saas"><div class="preview g5"></div><h3>Data Harbor</h3><p>Сайт цифровой платформы с тарифами и FAQ.</p></article>
+          <article class="project reveal" data-category="shop"><div class="preview g6"></div><h3>North Supply</h3><p>Большой каталог с акцентом на коллекции и стиль.</p></article>
+        </div>
+      </section>
+
+      <section class="section showcase">
+        <div class="showcase-copy reveal">
+          <p class="label">Как работает сайт</p>
+          <h2>Эмоциональная подача, понятная структура и готовность к росту.</h2>
+          <p>Такой формат подходит для агентства, бренда, онлайн-сервиса, студии, школы или интернет-магазина.</p>
+        </div>
+        <div class="dashboard reveal">
+          <article class="dash-card dash-wide"><small>Фокус недели</small><h3>Сильный первый экран, кейсы, доверие и быстрый путь к заявке.</h3></article>
+          <article class="dash-card"><small>Среднее время</small><strong>04:28</strong></article>
+          <article class="dash-card"><small>CTR формы</small><strong>7.4%</strong></article>
+          <article class="dash-card"><small>Последние действия</small><ul><li>Добавлены тарифы</li><li>Обновлены отзывы</li><li>Настроен FAQ</li><li>Подключён JS</li></ul></article>
+        </div>
+      </section>
+
+      <section class="section" id="pricing">
+        <div class="heading reveal">
+          <p class="label">Тарифы</p>
+          <h2>Можно выбрать базовый пакет или сразу большую версию сайта.</h2>
+        </div>
+        <div class="grid cards-3">
+          <article class="price reveal"><span class="plan">Start</span><h3>Одностраничник</h3><strong>от 25 000 ₽</strong><ul><li>До 7 блоков</li><li>Адаптивный дизайн</li><li>Форма заявки</li><li>Базовая анимация</li></ul><a class="btn btn-secondary" href="#contact">Выбрать</a></article>
+          <article class="price price-main reveal"><span class="plan">Pro</span><h3>Большой сайт</h3><strong>от 65 000 ₽</strong><ul><li>10-15 секций</li><li>Отзывы, FAQ, тарифы</li><li>Интерактив и фильтры</li><li>Подготовка под SEO</li></ul><a class="btn btn-primary" href="#contact">Популярный</a></article>
+          <article class="price reveal"><span class="plan">Scale</span><h3>Сайт + рост</h3><strong>от 120 000 ₽</strong><ul><li>Много страниц</li><li>Интеграции с CRM</li><li>Контент и аналитика</li><li>Поддержка после запуска</li></ul><a class="btn btn-secondary" href="#contact">Оставить заявку</a></article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="heading reveal">
+          <p class="label">Отзывы</p>
+          <h2>Слайдер отзывов уже встроен в сайт.</h2>
+        </div>
+        <div class="slider reveal">
+          <button class="arrow" id="prev" type="button" aria-label="Назад">←</button>
+          <div class="slides">
+            <article class="testimonial active"><p>“Сайт стал выглядеть дорого, а заявок стало заметно больше уже в первую неделю.”</p><strong>Марина Ковалёва</strong><span>Бренд мебели</span></article>
+            <article class="testimonial"><p>“Очень удобно, что код легко открыть в VS Code и продолжать развивать проект дальше.”</p><strong>Илья Демидов</strong><span>SaaS стартап</span></article>
+            <article class="testimonial"><p>“Нам понравилось, что сайт не шаблонный: много воздуха, сильная типографика и движение.”</p><strong>Анна Егорова</strong><span>Онлайн-магазин</span></article>
+          </div>
+          <button class="arrow" id="next" type="button" aria-label="Вперёд">→</button>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="heading reveal">
+          <p class="label">FAQ</p>
+          <h2>Частые вопросы перед запуском проекта.</h2>
+        </div>
+        <div class="faq">
+          <article class="faq-item reveal"><button class="faq-q" type="button">Можно ли менять код самому?</button><div class="faq-a"><p>Да, сайт сделан на HTML, CSS и JavaScript, так что его удобно редактировать в VS Code.</p></div></article>
+          <article class="faq-item reveal"><button class="faq-q" type="button">Подойдёт ли для бизнеса?</button><div class="faq-a"><p>Да. Такой шаблон подходит для услуг, агентств, SaaS, брендов и магазинов.</p></div></article>
+          <article class="faq-item reveal"><button class="faq-q" type="button">Можно добавить новые страницы?</button><div class="faq-a"><p>Да, структура легко расширяется: блог, каталог, отдельные лендинги и кейсы.</p></div></article>
+          <article class="faq-item reveal"><button class="faq-q" type="button">Есть ли адаптив под телефон?</button><div class="faq-a"><p>Да, в стилях уже есть мобильные и планшетные версии для всех основных секций.</p></div></article>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="contact reveal">
+          <div>
+            <p class="label">Контакты</p>
+            <h2>Если хочешь, я могу потом ещё переделать этот сайт под твою тему.</h2>
+            <p>Сейчас форма показывает демо-ответ на странице, но её можно подключить к реальной отправке данных.</p>
+          </div>
+          <form id="contactForm" class="form">
+            <label>Имя<input type="text" name="name" placeholder="Твоё имя" required></label>
+            <label>Email<input type="email" name="email" placeholder="mail@example.com" required></label>
+            <label>Тип проекта<select name="type"><option>Одностраничный сайт</option><option>Большой продающий сайт</option><option>Многостраничный сайт</option></select></label>
+            <label>Описание<textarea name="message" rows="5" placeholder="Расскажи, какой сайт тебе нужен"></textarea></label>
+            <button class="btn btn-primary" type="submit">Отправить заявку</button>
+            <p class="form-message" id="formMessage"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <strong>Nexa Studio</strong>
+        <p>Большой пример сайта, собранный в чистом коде.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Наверх</a>
+        <a href="#projects">Кейсы</a>
+        <a href="#contact">Связаться</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
